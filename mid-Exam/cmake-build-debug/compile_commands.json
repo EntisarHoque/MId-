@@ -1,0 +1,32 @@
+[
+{
+  "directory": "E:/mid-Exam/cmake-build-debug",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.2\\bin\\mingw\\bin\\G__~1.EXE -g -std=gnu++20 -fdiagnostics-color=always -o CMakeFiles\\mid_Exam.dir\\main.cpp.obj -c E:\\mid-Exam\\main.cpp",
+  "file": "E:/mid-Exam/main.cpp",
+  "output": "E:/mid-Exam/cmake-build-debug/CMakeFiles/mid_Exam.dir/main.cpp.obj"
+},
+{
+  "directory": "E:/mid-Exam/cmake-build-debug",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.2\\bin\\mingw\\bin\\G__~1.EXE -g -std=gnu++20 -fdiagnostics-color=always -o CMakeFiles\\mid_Exam.dir\\searchProduct.cpp.obj -c E:\\mid-Exam\\searchProduct.cpp",
+  "file": "E:/mid-Exam/searchProduct.cpp",
+  "output": "E:/mid-Exam/cmake-build-debug/CMakeFiles/mid_Exam.dir/searchProduct.cpp.obj"
+},
+{
+  "directory": "E:/mid-Exam/cmake-build-debug",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.2\\bin\\mingw\\bin\\G__~1.EXE -g -std=gnu++20 -fdiagnostics-color=always -o CMakeFiles\\mid_Exam.dir\\vehicle.cpp.obj -c E:\\mid-Exam\\vehicle.cpp",
+  "file": "E:/mid-Exam/vehicle.cpp",
+  "output": "E:/mid-Exam/cmake-build-debug/CMakeFiles/mid_Exam.dir/vehicle.cpp.obj"
+},
+{
+  "directory": "E:/mid-Exam/cmake-build-debug",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.2\\bin\\mingw\\bin\\G__~1.EXE -g -std=gnu++20 -fdiagnostics-color=always -o CMakeFiles\\mid_Exam.dir\\bookClass.cpp.obj -c E:\\mid-Exam\\bookClass.cpp",
+  "file": "E:/mid-Exam/bookClass.cpp",
+  "output": "E:/mid-Exam/cmake-build-debug/CMakeFiles/mid_Exam.dir/bookClass.cpp.obj"
+},
+{
+  "directory": "E:/mid-Exam/cmake-build-debug",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.2\\bin\\mingw\\bin\\G__~1.EXE -g -std=gnu++20 -fdiagnostics-color=always -o CMakeFiles\\mid_Exam.dir\\friendFunction.cpp.obj -c E:\\mid-Exam\\friendFunction.cpp",
+  "file": "E:/mid-Exam/friendFunction.cpp",
+  "output": "E:/mid-Exam/cmake-build-debug/CMakeFiles/mid_Exam.dir/friendFunction.cpp.obj"
+}
+]
